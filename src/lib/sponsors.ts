@@ -213,15 +213,6 @@ const sponsorSeeds: SponsorSeed[] = [
     tier: "new",
   },
   {
-    name: "pydantic",
-    image: "pydantic.svg.astro",
-    description:
-      "the python validation library everyone uses. now they do agents too.",
-    link: "https://soydev.link/pydantic",
-    categories: ["ai", "developer-tools"],
-    tier: "new",
-  },
-  {
     name: "qa wolf",
     image: "qa-wolf.svg.astro",
     description: "end-to-end test coverage without building a whole qa team.",
@@ -802,7 +793,6 @@ const sponsorTierSlugOrder: Record<SponsorTier, string[]> = {
   new: [
     "traycer",
     "qdrant",
-    "pydantic",
     "qa-wolf",
     "parallel",
     "mux",
