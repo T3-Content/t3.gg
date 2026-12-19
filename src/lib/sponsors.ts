@@ -643,10 +643,17 @@ const sponsorSeeds: SponsorSeed[] = [
   {
     name: "wispr flow",
     image: "wispr.svg.astro",
-    description: "the voice to text product that i can't live without",
+    description: "voice to text product",
     link: "https://soydev.link/wisprflow",
     categories: ["productivity"],
     slug: "wispr-flow",
+  },
+  {
+    name: "superwhisper",
+    image: "superwhisper.svg.astro",
+    description: "the voice to text product that i can't live without",
+    link: "https://soydev.link/superwhisper",
+    categories: ["productivity"],
     tier: "new",
   },
   {
@@ -791,6 +798,7 @@ const sponsorTierSlugOrder: Record<SponsorTier, string[]> = {
     "macroscope",
   ],
   new: [
+    "superwhisper",
     "traycer",
     "qdrant",
     "qa-wolf",
@@ -805,7 +813,6 @@ const sponsorTierSlugOrder: Record<SponsorTier, string[]> = {
     "trigger-dev",
     "magicpatterns",
     "rwx",
-    "wispr-flow",
     "dnsimple",
     "devin",
     "copilotkit",
