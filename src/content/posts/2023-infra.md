@@ -32,7 +32,7 @@ Upstash is the missing piece to most serverless stacks. If you feel like you HAV
 
 ### [Clerk](https://clerk.dev/?ref=theo)
 
-Auth is obnoxious. Well...auth WAS obnoxious. Clerk gets our stack. They even maintain a [t3-turbo fork](https://github.com/clerkinc/t3-turbo-and-clerk) with working auth on Next AND React Native 🤯
+Auth is obnoxious. Well...auth WAS obnoxious. Clerk gets our stack. They even maintain a [t3-turbo fork](https://github.com/clerk/t3-turbo-and-clerk) with working auth on Next AND React Native 🤯
 
 ## Everything Else
 
